@@ -1,4 +1,3 @@
-# my First Repo 
+# Git and Git Hub Repo 
 This is my first Repo <br>
-Learning Git and Git Hub <br>
-Author-Shakir Shah
+Learning Git and Git Hub
